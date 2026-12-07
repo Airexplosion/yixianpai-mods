@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.21",
+      "version": "0.16.22",
       "author": "yxp",
-      "description": "适配游戏001.0008.0008（Steam build26939223）。同步百家仙命与卡牌平衡，更新战斗计算规则。",
+      "description": "适配游戏 001.0008.0009。沿用游戏面板与本地百家仙命编辑，使用新版游戏战斗逻辑。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.21/com.yx.arena-0.16.21.zip",
-      "sha256": "2d49e11119b097223a1901dd81647c6a069f1f08e9c5b534dc4bf66d985b1924"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.22/com.yx.arena-0.16.22.zip",
+      "sha256": "ed3315ee664b6d2b1e865027b2611278e2b7781b0eadbfda73a8beb5d5390642"
     },
     {
       "id": "com.yx.cardcounter",
@@ -59,13 +59,13 @@
     {
       "id": "com.yx.canju",
       "name": "残局求解",
-      "version": "0.2.28",
+      "version": "0.2.29",
       "author": "yxp",
-      "description": "残局求解会试算合成与连续升级。现有牌未找到赢法时，列出额外拿到哪张牌有机会赢，并标明合成步骤与先后手。",
+      "description": "适配游戏 001.0008.0009。残局求解会试算合成与连续升级。现有牌未找到赢法时，列出额外拿到哪张牌有机会赢，并标明合成步骤与先后手。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.28/com.yx.canju-0.2.28.zip",
-      "sha256": "632ad98a9dc52cbc29163afaa5d42a62fb484958107b6f022e7e5903bb2f1b01"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.29/com.yx.canju-0.2.29.zip",
+      "sha256": "00b7f3067b03555380933cf350399e6fe4c18a5559641b8242a3ad072b80ca3b"
     },
     {
       "id": "com.yx.recordextras",
@@ -81,13 +81,13 @@
     {
       "id": "com.yx.wholereview",
       "name": "整局复盘",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "author": "yxp",
-      "description": "逐轮保存赢法与确定结论，重新打开可查看已求解方案，已跳过轮次可单独重算。依赖残局求解0.2.26或更新版本。",
+      "description": "适配游戏 001.0008.0009。逐轮保存赢法与确定结论，重新打开可查看已求解方案，已跳过轮次可单独重算。依赖残局求解0.2.29或更新版本。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.13/com.yx.wholereview-0.1.13.zip",
-      "sha256": "6579cc1c57248b5eaa3d898d60d10ee94ff9f507d07785b62814d2c435485866"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.14/com.yx.wholereview-0.1.14.zip",
+      "sha256": "37cce01ddf49a21c2e075a770befc48a419f9a7f8497e8776c0de17c4cab32f4"
     },
     {
       "id": "com.yx.statuscalc",
