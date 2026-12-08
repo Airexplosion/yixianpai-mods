@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.23",
+      "version": "0.16.24",
       "author": "yxp",
-      "description": "修复新版练习场随机取值失效，恢复五雷轰顶的卦象判定、风雷涌动的数值范围和驱邪丹的负面状态选择。",
+      "description": "修复五行阵旗选牌顺序，校正极·灯焰飞舞、马、梦·崩拳连崩、无尽崩绝等牌的数值、手牌和随机牌池规则。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.23/com.yx.arena-0.16.23.zip",
-      "sha256": "14503f6c44752432d83cf2addcd6b9a533f286439dfbcffd9c4ea9d04105b7b7"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.24/com.yx.arena-0.16.24.zip",
+      "sha256": "c8641d86e909d8c8213048c442a65af0fd553f43b6f6f2199491245d4a312677"
     },
     {
       "id": "com.yx.cardcounter",
