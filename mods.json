@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.22",
+      "version": "0.16.23",
       "author": "yxp",
-      "description": "适配游戏 001.0008.0009。沿用游戏面板与本地百家仙命编辑，使用新版游戏战斗逻辑。",
+      "description": "修复新版练习场随机取值失效，恢复五雷轰顶的卦象判定、风雷涌动的数值范围和驱邪丹的负面状态选择。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.22/com.yx.arena-0.16.22.zip",
-      "sha256": "ed3315ee664b6d2b1e865027b2611278e2b7781b0eadbfda73a8beb5d5390642"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.23/com.yx.arena-0.16.23.zip",
+      "sha256": "14503f6c44752432d83cf2addcd6b9a533f286439dfbcffd9c4ea9d04105b7b7"
     },
     {
       "id": "com.yx.cardcounter",
