@@ -36,14 +36,25 @@
     },
     {
       "id": "com.yx.skipbattle",
-      "name": "斗法跳过按钮",
-      "version": "1.0.1",
+      "name": "跳过战斗（原生）",
+      "version": "1.1.0",
       "author": "yxp",
-      "description": "一进入斗法阶段就调出游戏自带的「跳过战斗」按钮（游戏自己要到第 16 回合才给）。只调出按钮、不加速，按不按由你决定。",
+      "description": "斗法开始即显示原版跳过按钮，点击走游戏原生结算。提前显示不再触发 4 倍速，保留正常斗法加速。与纯拔线版二选一。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-skipbattle",
-      "download": "https://github.com/Airexplosion/yixianpai-skipbattle/releases/download/v1.0.1/com.yx.skipbattle-1.0.1.zip",
-      "sha256": "c3a4e7bd18012402f1659959a30b3298da66f55acf5cecafafd53d1fda5eeea1"
+      "download": "https://github.com/Airexplosion/yixianpai-skipbattle/releases/download/v1.1.0/com.yx.skipbattle-1.1.0.zip",
+      "sha256": "989aee859777fa1c48752671744f7b0a09d38e9e4b61db5149aa2bc725e4f05d"
+    },
+    {
+      "id": "com.yx.skipdirect",
+      "name": "跳过战斗（纯拔线）",
+      "version": "1.0.0",
+      "author": "yxp",
+      "description": "斗法开始即可点击跳过，直接回到换牌并刷新服务器状态，略过跳过结算倒计时。不改变开场速度。与原生版同时启用时本版优先。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/Airexplosion/yixianpai-mods",
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.skipdirect-v1.0.0/com.yx.skipdirect-1.0.0.zip",
+      "sha256": "22afa695ff50642a5ae060e533b0284e53356d2e92c8bf87015cc3d1c5d0374b"
     },
     {
       "id": "com.yx.guides",
