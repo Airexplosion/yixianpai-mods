@@ -158,13 +158,13 @@
     {
       "id": "com.yx.drawpredict",
       "name": "换牌概率推演",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "author": "yxp",
-      "description": "基于牌序论（前部移除顺序统计量 + 累计加入数选堆）的实时换牌概率推演与侧边「牌序玉简」悬浮窗。零 Python 依赖、独立进程计算不卡游戏；在推荐换出的手牌上显示贴边金玉光圈（F8 开关，已标星目标牌永不推荐换掉），支持当季全牌池搜牌、自定义预设、五境自动切换路线、YXP1 分享码导入导出与前台跟随隐藏。需开启游戏设置中的「换牌时显示牌池变化」。含原生代码。",
+      "description": "基于牌序论（前部移除顺序统计量 + 累计加入数选堆）的实时换牌概率推演与侧边「牌序玉简」悬浮窗。零 Python 依赖、独立进程计算不卡游戏；全屏/最大化时自动收起为屏幕边缘 6px 玉简边条，鼠标完全贴近屏幕右/左边缘即平滑滑出、移回对局自动收起（支持一键临时钉住与多屏防溢出）；在推荐换出的手牌上显示贴边金玉光圈（F8 开关，已标星目标牌永不推荐换掉），支持当季全牌池搜牌、自定义预设、五境自动切换路线与 YXP1 分享码导入导出。需开启游戏设置中的「换牌时显示牌池变化」。含原生代码。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-drawpredict",
-      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.5.0/com.yx.drawpredict-0.5.0.zip",
-      "sha256": "4c497f730f91422d17738e427d5dcc7096720797cf6a57b0cd470b56cd2b113c"
+      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.5.1/com.yx.drawpredict-0.5.1.zip",
+      "sha256": "b2d8abe36cc50b1382b508fcf6f9da22b11d039e3281f687bcde7ac0437bf42a"
     }
   ]
 }
