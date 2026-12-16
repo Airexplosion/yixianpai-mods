@@ -169,13 +169,13 @@
     {
       "id": "com.yx.drawpredict",
       "name": "换牌概率推演",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "author": "yxp",
-      "description": "基于牌序论（前部移除顺序统计量 + 累计加入数选堆）的实时换牌概率推演与侧边「牌序玉简」悬浮窗。零 Python 依赖、独立后台进程持续计算不卡游戏；支持为单张目标牌设置期望数量（自动统计手牌/牌桌/玉瓶 1/2/4 份折算，集齐后自动重算概率，多余张自动纳入换牌范围并优先亮 1 级牌光圈）；全屏与窗口化全屏自动收起为「‹ 玉简」墨金竖排书签边条，贴边滑出/点击展开或按 F9 随时呼出、移出即刻干脆收起；支持当季全牌池搜牌、自定义预设、五境自动切换路线与 YXP1 分享码导入导出，F8 开关光圈。建议开启游戏设置中的「换牌时显示牌池变化」。含原生代码。",
+      "description": "基于牌序论（前部移除顺序统计量 + 累计加入数选堆）的实时换牌概率推演与侧边「牌序玉简」悬浮窗。零 Python 依赖、独立后台进程持续计算不卡游戏；支持为单张目标牌设置期望数量（自动统计手牌/牌桌/玉瓶已有张数，常规合成牌 1/2/4 份折算、灵植成长牌自动升星按 1 张统计，集齐后重算概率，多余张自动纳入换牌范围并优先亮最低星级光圈）；全屏与窗口化全屏自动收起为「‹ 玉简」墨金竖排书签边条，贴边滑出/点击展开或按 F9 随时呼出、移出即刻干脆收起；支持当季全牌池搜牌、自定义预设、五境自动切换路线与 YXP1 分享码导入导出，F8 开关光圈。建议开启游戏设置中的「换牌时显示牌池变化」。含原生代码。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-drawpredict",
-      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.6.0/com.yx.drawpredict-0.6.0.zip",
-      "sha256": "2944642be6fbb4d127028129770f3787b57744b0aa35d752bb2569759aa2bdd0"
+      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.6.1/com.yx.drawpredict-0.6.1.zip",
+      "sha256": "3f8d54300e09749f51843459915c3dc442c17b323f595e91194fc50193c4241e"
     }
   ]
 }
