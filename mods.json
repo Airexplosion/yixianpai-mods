@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.26",
+      "version": "0.16.27",
       "author": "yxp",
-      "description": "详细设置新增「百家 / 刻印」。可分别编辑双方的百家仙命、刻纹位置和刻印栏，设置轮次及双方共用的轮换牌池。自动模式下选择万象轮转会切换到天衍万象牌池。",
+      "description": "适配 001.0008.0011。百家仙命编辑按游戏配置选择刻纹格位，破招限最后两格，护体限最后六格。魔剑提示跟随当前编辑方。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.26/com.yx.arena-0.16.26.zip",
-      "sha256": "fb8be5914825031a3abf173a9f3ce39e80ef9499397ace896e0785291df1b06e"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.27/com.yx.arena-0.16.27.zip",
+      "sha256": "39c5cd3ef97cd5887966219c857384b891e4fea64b85c871b8739320d262eeb2"
     },
     {
       "id": "com.yx.cardcounter",
@@ -70,13 +70,13 @@
     {
       "id": "com.yx.canju",
       "name": "残局求解",
-      "version": "0.2.34",
+      "version": "0.2.35",
       "author": "yxp",
-      "description": "修正澄心·无极消耗灵气后的追加攻击。刻印栏保留空位与顺序，刻纹单独显示牌桌位置。对手刻纹位置未知时继续试算，试打一局后可重新求解。",
+      "description": "适配 001.0008.0011。更新百家仙命、变招刻纹和卡牌结算，限制护体、破招等刻纹的可选格位，修正未知对手刻纹的试算范围。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.34/com.yx.canju-0.2.34.zip",
-      "sha256": "4e7d63994da739ac607681da44dd6e758c1bf4c929124bbbe7030f01d291cbc6"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.35/com.yx.canju-0.2.35.zip",
+      "sha256": "c33932ffae6f328a4d2ba7b013420a6c58a5676573ae562833178622bf3be2b6"
     },
     {
       "id": "com.yx.recordextras",
@@ -92,24 +92,24 @@
     {
       "id": "com.yx.wholereview",
       "name": "整局复盘",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "author": "yxp",
-      "description": "适配当前战绩版本和残局求解 0.2.34。对手刻纹位置未知时按候选位置试算，不能确认时保留「未定」。",
+      "description": "适配 001.0008.0011 战绩，使用残局求解 0.2.35。逐轮求解按新版刻纹格位试算，保留对手已知位置。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.16/com.yx.wholereview-0.1.16.zip",
-      "sha256": "55f38743640300e04681bb38b3c49fe68e65e0aa5420377fa6c22e99c61b6c11"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.17/com.yx.wholereview-0.1.17.zip",
+      "sha256": "38e5e6e7a513ee8c31378668206db376ff8f09cd683dc7a83a31cdc5f821472b"
     },
     {
       "id": "com.yx.statuscalc",
       "name": "状态计算器",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "author": "yxp",
-      "description": "同步新版模拟器与澄心·无极的追加攻击。复盘时补读对手刻印和百家刻纹选项。",
+      "description": "同步 001.0008.0011 卡牌与百家仙命结算，更新生机迸发、调息养身、俗尘化影、灵灌崩拳及变招刻纹等效果。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "sha256": "d1ad284a556d1c3ec3349f925de7931ec00a9a88129d14ce07753d64ce46040a",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.statuscalc-v0.1.17/com.yx.statuscalc-0.1.17.zip"
+      "sha256": "0a8930117d815db1f96c0017dcc959cc2a39815e726ed03d68fd081debe139ae",
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.statuscalc-v0.1.18/com.yx.statuscalc-0.1.18.zip"
     },
     {
       "id": "com.lejiu.dangeralert",
