@@ -176,6 +176,17 @@
       "repo": "https://github.com/Airexplosion/yixianpai-drawpredict",
       "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.7.0/com.yx.drawpredict-0.7.0.zip",
       "sha256": "800c3a01099a4f17eccafe5c76993053d24e636a506a3ac9a119cb80e0e2d875"
+    },
+    {
+      "id": "com.lejiu.plead",
+      "name": "快捷慈念曲",
+      "version": "0.6.0",
+      "author": "乐九",
+      "description": "5999分渡劫被踹\n锻体来太晚没法上本\n哈哈，觉得眼熟？😃\n这样的场景，此时此刻正在三洲各处上演✋😮🖐️\n下一个可能就是你👈😐\n除非你能做出生命中最重要的选择😃🤌\n（一阵慷慨激昂的音乐）🎵\n向所有人证明，你有不惧封号的勇气😎⛑️\n加入慈念曲的行列吧💪\n点击快捷键自动发送预设求饶文本\n用卖惨让敌人将胜利分享与你\n当然，也可能会被判定为护道行为\n使用本mod后果自负\n记得在配置中写一份专属于你自己的求饶宣言哦",
+      "sdkVersion": "\u003e=1.0.0 \u003c2.0.0",
+      "repo": "https://github.com/luolexiao/yixianpai-plead",
+      "download": "https://github.com/luolexiao/yixianpai-plead/releases/download/v0.6.0/com.lejiu.plead-0.6.0.zip",
+      "sha256": "936fda6360e68b21e99fea007e43e847484fb36030fb28639af990615ecbd151"
     }
   ]
 }
