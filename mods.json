@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.27",
+      "version": "0.16.28",
       "author": "yxp",
-      "description": "适配 001.0008.0011。百家仙命编辑按游戏配置选择刻纹格位，破招限最后两格，护体限最后六格。魔剑提示跟随当前编辑方。",
+      "description": "适配 Steam 27467814 的百家仙命面板，修复练习场和整局复盘导入时提示「离线保护不完整，禁止进场」。修复伤害统计。离线时请在「百家 / 刻印」直接选择仙命。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.27/com.yx.arena-0.16.27.zip",
-      "sha256": "39c5cd3ef97cd5887966219c857384b891e4fea64b85c871b8739320d262eeb2"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.28/com.yx.arena-0.16.28.zip",
+      "sha256": "ec03a9e6a7a12a23b1df6190cd23c4989cd892820fd7a03b575bd02c8f64e160"
     },
     {
       "id": "com.yx.cardcounter",
@@ -136,13 +136,13 @@
     {
       "id": "com.yx.tournamentlobby",
       "name": "比赛大厅",
-      "version": "0.4.19",
+      "version": "0.4.20",
       "author": "yxp",
       "description": "玩家公开试玩。通过「对战模式 → 比赛大厅」开房、入座或观战。支持双人 Solo、四人编排和四队登仙塔双排。双排可选择百家之道或天衍万象，设置角色与副职业禁限、跨门派传牌，按队编排对手。房内可添加练习傀儡，赛后可按轮复盘。登仙塔设独立裁判席，可点头像实时跟看，备战仅公开上一轮上阵牌。 等待房可转让房主，修复跳过战斗动画后下一轮发牌卡顿。 看完或跳过本桌战斗后，可先进入下一轮备战。 房主可设置每轮备战秒数，进房前可查看房规。\n\n房主和选手均需在 MOD 管理器安装并启用「比赛大厅」，再通过管理器启动 Steam 版游戏。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.tournamentlobby-v0.4.19/com.yx.tournamentlobby-0.4.19.zip",
-      "sha256": "dc9e71b0d63dcaad0dfc8ed84bac7055a0a13c68dc54749759c0ee3f6664332d"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.tournamentlobby-v0.4.20/com.yx.tournamentlobby-0.4.20.zip",
+      "sha256": "eece6aac1c08d0ac171a0a214eb68a92e2742d122f7ab941a2a59245f9e3cc02"
     },
     {
       "id": "com.yx.mistakebook",
