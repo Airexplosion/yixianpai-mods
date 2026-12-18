@@ -176,6 +176,17 @@
       "repo": "https://github.com/Airexplosion/yixianpai-drawpredict",
       "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.7.0/com.yx.drawpredict-0.7.0.zip",
       "sha256": "800c3a01099a4f17eccafe5c76993053d24e636a506a3ac9a119cb80e0e2d875"
+    },
+    {
+      "id": "com.lejiu.carddowngrade",
+      "name": "卡牌降级",
+      "version": "0.3.2",
+      "author": "lejiu",
+      "description": "你还在因为对手的卡牌样式比你的高级而羡慕吗？\n拒绝绘卷炫耀从你他做起\n订阅该mod后，备战阶段与战斗阶段时其它道友的卡牌样式均会被降级为基础样式\n而你！保持不变\n当然我保留了一部分，以告诉你mod正在生效😋(战绩页面正常显示)",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/luolexiao/yixianpai-carddowngrade",
+      "download": "https://github.com/luolexiao/yixianpai-carddowngrade/releases/download/v0.3.2/com.lejiu.carddowngrade-0.3.2.zip",
+      "sha256": "a2545ef0b01e3000723b1b3cb5fa5ad0d8335c7237c03e5748d5f9d9dedd245b"
     }
   ]
 }
