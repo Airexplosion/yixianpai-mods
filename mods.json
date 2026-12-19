@@ -209,6 +209,17 @@
       "repo": "https://github.com/Theoubei/yixianpai-card-diy",
       "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.4.2/com.cuanbei.carddiy-0.4.2.zip",
       "sha256": "d114749b1bc51adefd660bd8d2a11ca9e9c3e423ef882fefd32e111e35f1bdbb"
+    },
+    {
+      "id": "com.cuanbei.enemyboard",
+      "name": "对手牌谱",
+      "version": "0.6.0",
+      "author": "Cuanbei",
+      "description": "只读记录对局中各对手历轮摆牌与境界/命元/修为/血限关键数值，还原原版 1/2/3 级卡面并支持零卡顿切换、头像对手栏、悬停放大、右键看原版大图及危险牌预警（不发包、不读手牌、观战/回放禁用）。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/Theoubei/yixianpai-enemyboard",
+      "download": "https://github.com/Theoubei/yixianpai-enemyboard/releases/download/v0.6.0/com.cuanbei.enemyboard-0.6.0.zip",
+      "sha256": "bc24bb5878ef8df33e9a741a05090cb1e6da059b66ef98184ea5fc1b8695a11a"
     }
   ]
 }
