@@ -209,6 +209,17 @@
       "repo": "https://github.com/Theoubei/yixianpai-card-diy",
       "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.4.1/com.cuanbei.carddiy-0.4.1.zip",
       "sha256": "9b4e5fa5a793b5219ba0beb41e755c568fc085cbd0dd93d607e4475df0befc63"
+    },
+        {
+      "id": "com.cuanbei.carddiy",
+      "name": "卡牌 DIY 编辑器",
+      "version": "0.4.2",
+      "author": "Cuanbei",
+      "description": "卡牌 DIY 工作台：5档官方品质流光、Spine及超凡至臻动效皮肤、一键与批量导出高清PNG/动效GIF。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/Theoubei/yixianpai-card-diy",
+      "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.4.2/com.cuanbei.carddiy-0.4.2.zip",
+      "sha256": "d114749b1bc51adefd660bd8d2a11ca9e9c3e423ef882fefd32e111e35f1bdbb"
     }
   ]
 }
