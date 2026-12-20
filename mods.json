@@ -242,6 +242,17 @@
       "repo": "https://github.com/luolexiao/yixianpai-rankdream",
       "download": "https://github.com/luolexiao/yixianpai-rankdream/releases/download/v0.4.1/com.lejiu.rankdream-0.4.1.zip",
       "sha256": "7b545a2044e0a085db6bc96c2e1801ed23d0c7897f84e1071105e4d191f4e04c"
+    },
+    {
+      "id": "com.yixianhud.deckatlas",
+      "name": "牌库总览",
+      "version": "0.5.0",
+      "author": "YixianHUD",
+      "description": "备战按 Tab 打开原生图鉴，查看本局已解锁的牌、各牌剩余张数和门派、副职合计。支持万象轮转等百家之道机制，估算值单独标示。Esc 关闭。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/invoker23334/yixianpai-deckatlas",
+      "download": "https://github.com/invoker23334/yixianpai-deckatlas/releases/download/v0.5.0/com.yixianhud.deckatlas-0.5.0.zip",
+      "sha256": "5d0b9e8beaec98ea500494c3914a3e5ed42c09d0335b9fa72aab9dbaf79aff9a"
     }
   ]
 }
