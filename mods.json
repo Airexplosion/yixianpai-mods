@@ -202,13 +202,13 @@
     {
       "id": "com.cuanbei.carddiy",
       "name": "卡牌 DIY 编辑器",
-      "version": "0.4.3",
+      "version": "0.5.0",
       "author": "Cuanbei",
-      "description": "卡牌 DIY 工作台：5档官方品质流光、Spine及超凡至臻动效皮肤、一键与批量导出高清PNG/动效GIF，支持官方「耗尽」词条与自由自定义词条/颜色。",
+      "description": "独立桌面卡牌 DIY 工作台：原生两卡融合（自定义斜切角度位置/正立卡面/一键对调）、梦境卡边框与镜像、自由镜像旋转裁剪、撤销重做、5档流光与 Spine/超凡至臻动效、官方「耗尽」及自定义色、一键与批量导出高清PNG/动效GIF。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Theoubei/yixianpai-card-diy",
-      "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.4.3/com.cuanbei.carddiy-0.4.3.zip",
-      "sha256": "428092c180a484e78990f2feca324fad72cdb966a021e34c968ecf7b5dd69614"
+      "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.5.0/com.cuanbei.carddiy-0.5.0.zip",
+      "sha256": "cfa63509ff8a19b8759b5ad0c0a263878760baa6e670c0f784b030bb03594644"
     },
     {
       "id": "com.cuanbei.enemyboard",
