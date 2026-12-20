@@ -220,6 +220,17 @@
       "repo": "https://github.com/Theoubei/yixianpai-enemyboard",
       "download": "https://github.com/Theoubei/yixianpai-enemyboard/releases/download/v0.6.0/com.cuanbei.enemyboard-0.6.0.zip",
       "sha256": "bc24bb5878ef8df33e9a741a05090cb1e6da059b66ef98184ea5fc1b8695a11a"
+    },
+    {
+      "id": "com.lejiu.rankdream",
+      "name": "道尊体验卡",
+      "version": "0.4.1",
+      "author": "乐九",
+      "description": "老实上分，很枯燥吧？\n订阅道尊体验卡解锁完美人生\n你的分数由你指定！\n当然……这只能截图装一下，但，又有谁会知道呢？\n请在模组配置中填写你需要的天梯分或对应角色道心分，输入-1时显示你的真实分值\n*致敬超绝盗尊大王Airexplosion*",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/luolexiao/yixianpai-rankdream",
+      "download": "https://github.com/luolexiao/yixianpai-rankdream/releases/download/v0.4.1/com.lejiu.rankdream-0.4.1.zip",
+      "sha256": "7b545a2044e0a085db6bc96c2e1801ed23d0c7897f84e1071105e4d191f4e04c"
     }
   ]
 }
