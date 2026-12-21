@@ -253,6 +253,17 @@
       "repo": "https://github.com/invoker23334/yixianpai-deckatlas",
       "download": "https://github.com/invoker23334/yixianpai-deckatlas/releases/download/v0.5.0/com.yixianhud.deckatlas-0.5.0.zip",
       "sha256": "5d0b9e8beaec98ea500494c3914a3e5ed42c09d0335b9fa72aab9dbaf79aff9a"
+    },
+    {
+      "id": "com.cuanbei.revealopponent",
+      "name": "开局明牌",
+      "version": "1.0.0",
+      "author": "Cuanbei",
+      "description": "斗法开局时同步翻开对手全部卡组并支持悬停查看，保持原版对手出牌上浮动画与自动倍速节奏，零发包纯本地显示。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/Theoubei/yixianpai-reveal-opponent",
+      "download": "https://github.com/Theoubei/yixianpai-reveal-opponent/releases/download/v1.0.0/com.cuanbei.revealopponent-1.0.0.zip",
+      "sha256": "65d010a764106eda1139e21d0decc15c2451cc25eb6f30fede8357f3eae61560"
     }
   ]
 }
