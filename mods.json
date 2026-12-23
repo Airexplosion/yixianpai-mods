@@ -264,6 +264,17 @@
       "repo": "https://github.com/Theoubei/yixianpai-reveal-opponent",
       "download": "https://github.com/Theoubei/yixianpai-reveal-opponent/releases/download/v1.0.0/com.cuanbei.revealopponent-1.0.0.zip",
       "sha256": "65d010a764106eda1139e21d0decc15c2451cc25eb6f30fede8357f3eae61560"
+    },
+    {
+      "id": "com.sharpobject.yuhe",
+      "name": "俞鹤，求你别搞我了！",
+      "version": "0.1.0",
+      "author": "sharpobject",
+      "description": "Click Yu He's recipes, Spirit Feather or Spring Course Tea to choose cards safely. Adds spending warnings, visual hand sorting, engraving tabs, Switch controls and copy previews.",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/sharpobject/yxp-yu-he",
+      "download": "https://github.com/sharpobject/yxp-yu-he/releases/download/v0.1.0/com.sharpobject.yuhe-0.1.0.zip",
+      "sha256": "b7bd3c675d35f66209f9bf279ce0c493e5b8e7763213e1e6bfaf5c753989d2ca"
     }
   ]
 }
