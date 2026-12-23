@@ -224,13 +224,13 @@
     {
       "id": "com.cuanbei.arenacarddiy",
       "name": "练习场自定义卡牌",
-      "version": "0.3.0",
+      "version": "0.5.2",
       "author": "Cuanbei",
-      "description": "在练习场（com.yx.arena）与卡牌 DIY 编辑器（com.cuanbei.carddiy）前置下，高自由度可视化编排 1/2/3 级实战卡牌：全面支持木刺、七星定魂停回合、龙再动上限、崩拳连顺延附魔、转移Buff、奇偶格/先机/后招/蓄灵/耗尽、条件免耗、持续效果替换、虚弱破绽倍率增减、跳过下张牌、单/全部负面计数与四则公式、下一次攻击附带、被动/开局/炼化灵植生效、以及粽子牌与马牌活动机制，与练习场零钩子冲突。",
+      "description": "在练习场（com.yx.arena）与卡牌 DIY 编辑器（com.cuanbei.carddiy >= 0.5.0）前置下，高自由度编排 1/2/3 级实战卡牌：支持两卡融合与梦境卡面、卡组/已用牌关键词计数、攻击修正与减生命及上限转化、加至N层、属性视为Buff/耗灵改耗资源/每失N防触发等限时持续规则，并采用统一风格局内状态浮标。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Theoubei/yixianpai-arena-card-diy",
-      "download": "https://github.com/Theoubei/yixianpai-arena-card-diy/releases/download/v0.3.0/com.cuanbei.arenacarddiy-0.3.0.zip",
-      "sha256": "87dbd8b9ded037a449f700d57cc31bf193b7dbaa77329a9c03880d1f36524977"
+      "download": "https://github.com/Theoubei/yixianpai-arena-card-diy/releases/download/v0.5.2/com.cuanbei.arenacarddiy-0.5.2.zip",
+      "sha256": "82794ec78d7acb01477afab67540c7d006a8b04ee703181a3b34c80801d05abb"
     },
     {
       "id": "com.lejiu.rankdream",
