@@ -276,16 +276,16 @@
       "download": "https://github.com/sharpobject/yxp-yu-he/releases/download/v0.1.0/com.sharpobject.yuhe-0.1.0.zip",
       "sha256": "b7bd3c675d35f66209f9bf279ce0c493e5b8e7763213e1e6bfaf5c753989d2ca"
     },
-    {
-      "id": "local.yxp.damageprobe",
-      "name": "出牌参谋 / PlayAdvisor",
-      "version": "1.0.0",
-      "author": "Setaria",
-      "description": "《弈仙牌》出牌参谋：博弈由玩家抉择——可选常规/防困/困仙/梦困、先手/后手/双向，并设置必带牌、固定格、指定动数和锻体优先。结合当前牌桌、手牌、境界、仙命与对手上一轮牌组，搜索并比较 10 动内的斩杀与伤害；也可切换沙包模式。Ctrl+Alt+Z 打开，需启用「残局求解」。",
-      "sdkVersion": ">=1.0.0 <2.0.0",
-      "repo": "https://github.com/Setaria492/yixianpai-playadvisor",
-      "download": "https://github.com/Setaria492/yixianpai-playadvisor/releases/download/v1.0.0/local.yxp.damageprobe-1.0.0.zip",
-      "sha256": "ef9c16cb02bbe6d3205f0e787a30d627ece1e317c40a24dcc83d0a867b665f89"
-    }
+  {
+    "id": "com.yxp.playadvisor",
+    "name": "出牌参谋 / PlayAdvisor",
+    "version": "1.0.1",
+    "author": "Setaria",
+    "description": "《弈仙牌》出牌参谋：博弈由玩家抉择——可选常规/防困/困仙/梦困、先手/后手/双向，并设置必带牌、固定格、指定动数和锻体优先。结合当前牌桌、手牌、境界、仙命与对手上一轮牌组，搜索并比较 10 动内的斩杀与伤害；也可切换沙包模式。Ctrl+Alt+Z 打开，需启用「残局求解」。",
+    "sdkVersion": ">=1.0.0 <2.0.0",
+    "repo": "https://github.com/Setaria492/yixianpai-playadvisor",
+    "download": "https://github.com/Setaria492/yixianpai-playadvisor/releases/download/v1.0.1/com.yxp.playadvisor-1.0.1.zip",
+    "sha256": "ae56b7bada0a81a2afb52ce8ebda418bbd1c7c4f4fa6c60303028ecda5b177e1"
+  }
   ]
 }
