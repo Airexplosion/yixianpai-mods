@@ -174,7 +174,7 @@
       "description": "基于牌序论的实时换牌概率推演与侧边「牌序玉简」悬浮窗（零 Python 依赖、独立原生进程运行不卡游戏）。按顺序记录当轮换牌并联合推演门派与副职双堆牌序，精准处理前部移除、首换重抽、偏好效果以及画师/五行璞玉/兑换券/好奇心等特殊生成牌；支持为单张目标牌设置期望数量（常规合成牌 1/2/4 折算、灵植成长牌按 1 张统计，集齐重算概率，多余张自动纳入换牌范围并优先亮最低星级光圈）；跟随游戏语言自动切换中/英文界面与牌名且配置互通；全屏自动收起为「‹ 玉简」书签边条，贴边滑出或按 F9 呼出；支持全牌池搜牌、自定义预设、五境自动路线与 YXP1 分享码，F8 开关光圈。建议开启游戏设置中的「换牌时显示牌池变化」。含原生代码。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-drawpredict",
-      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.7.0/com.yx.drawpredict-0.7.0.zip",
+      "download": "https://github.com/Airexplosion/yixianpai-drawpredict/releases/download/v0.8.0/com.yx.drawpredict-0.8.0.zip",
       "sha256": "4c74ef1a7540d22f5c522ddc51aa9d48f452ac3c7053ec5f39b60c70be9cf38e"
     },
     {
