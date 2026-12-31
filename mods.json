@@ -224,13 +224,13 @@
     {
       "id": "com.cuanbei.arenacarddiy",
       "name": "练习场自定义卡牌",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "author": "Cuanbei",
-      "description": "在练习场（com.yx.arena）与卡牌 DIY 编辑器（com.cuanbei.carddiy >= 0.5.1）前置下，适配 2026-12-31 游戏更新（BattleBuffManager / CardExecutionContext / BattleCardInfo / 招式强化词缀防串扰），高自由度编排 1/2/3 级实战卡牌，支持出牌历史与去重计数、防减半后/敌方加灵/被攻前触发器、按量减耗与耗尽灵气、出牌前附魔、气势防溢出拦截及本地 JSON 智能合并。",
+      "description": "在练习场（com.yx.arena）与卡牌 DIY 编辑器（com.cuanbei.carddiy >= 0.5.1）前置下，适配 2026-12-31 游戏更新（BattleBuffManager / CardExecutionContext / BattleCardInfo / 招式强化词缀防串扰），修复减伤次数盾、虚弱/破绽自定义倍率、追击与普通伤害扣防、后招原生判定、本地自动存档隔离防回滚与粽子状态映射。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Theoubei/yixianpai-arena-card-diy",
-      "download": "https://github.com/Theoubei/yixianpai-arena-card-diy/releases/download/v0.7.1/com.cuanbei.arenacarddiy-0.7.1.zip",
-      "sha256": "2cf183b2887d63ff524e0eb17c8133764f70871bb3bb67dd6d40f994273fa778"
+      "download": "https://github.com/Theoubei/yixianpai-arena-card-diy/releases/download/v0.7.2/com.cuanbei.arenacarddiy-0.7.2.zip",
+      "sha256": "2a25f93daa08b14e307fef0c5192f32051bda72a872489bf137c30b531130172"
     },
     {
       "id": "com.lejiu.rankdream",
