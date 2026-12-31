@@ -4,13 +4,13 @@
     {
       "id": "com.yx.arena",
       "name": "练习场",
-      "version": "0.16.30",
+      "version": "0.16.31",
       "author": "yxp",
-      "description": "适配新版仙魔选择面板，确认时核对当前轮次和候选记录，避免换边或刷新后误选。持续牌刻纹 30014 按出牌前的首次使用状态判定。",
+      "description": "适配新版战斗和图鉴。恢复本地随机取值、逐牌暂停、伤害统计与赛季筛选，持续牌重放按新版原生计次。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-arena",
-      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.30/com.yx.arena-0.16.30.zip",
-      "sha256": "b8223af6ae4f3b185743ee3a718cd298a9dc5778d74f5feb88d91e838dc89410"
+      "download": "https://github.com/Airexplosion/yixianpai-arena/releases/download/v0.16.31/com.yx.arena-0.16.31.zip",
+      "sha256": "665f55259c1d3d44c8e2cc8827352e02d61d8dc3f88097a5e6e5246f6e509d55"
     },
     {
       "id": "com.yx.cardcounter",
@@ -70,13 +70,13 @@
     {
       "id": "com.yx.canju",
       "name": "残局求解",
-      "version": "0.2.37",
+      "version": "0.2.38",
       "author": "yxp",
-      "description": "更新卡牌和仙魔策略结算。指定格持续牌重放纳入选格求解，复盘导入保留对应格位。",
+      "description": "按 001.0008.0013 更新战绩读取和求解，修正焚花印、须臾、临时牌与 AI 开战效果。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.37/com.yx.canju-0.2.37.zip",
-      "sha256": "c9f2ee7e47826438bf65b2570f2eef2056508f43d66adef5eb179add641746de"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.canju-v0.2.38/com.yx.canju-0.2.38.zip",
+      "sha256": "e9fa1345b5e2522c8bd7d69c3a5e46b6041967ffad0d77e8214b756dfce7a96d"
     },
     {
       "id": "com.yx.recordextras",
@@ -92,24 +92,24 @@
     {
       "id": "com.yx.wholereview",
       "name": "整局复盘",
-      "version": "0.1.18",
+      "version": "0.1.19",
       "author": "yxp",
-      "description": "逐轮求解保留双方镜像身份和开战命元，修正聆羽等开战效果。需要残局求解 0.2.36 或更新版本。",
+      "description": "支持 001.0008.0013 战绩，逐轮保留双方 AI 和镜像身份。需要残局求解 0.2.38 或更新版本。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.18/com.yx.wholereview-0.1.18.zip",
-      "sha256": "0e0827f6f2269d564d7b8580853398bdd59321e23d6eff3baeef4196a5443532"
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.wholereview-v0.1.19/com.yx.wholereview-0.1.19.zip",
+      "sha256": "0bad0cced43d5f02eb24befe0233cac806c05511213c451566c7e97e10f0adec"
     },
     {
       "id": "com.yx.statuscalc",
       "name": "状态计算器",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "author": "yxp",
-      "description": "更新仙魔策略分阶段生效轮次、剑挡首次触发和持续牌重放，按新版卡表预测血量与造伤。",
+      "description": "同步新版战斗计算库和卡表，修正焚花印、须臾、临时牌和 AI 体魄结算。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
-      "sha256": "85bfa82a30a57476e671e414df536d2cdbfd2cca31a1f18b8a250c5445f11fc8",
-      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.statuscalc-v0.1.20/com.yx.statuscalc-0.1.20.zip"
+      "sha256": "3d086dcd79e64b45783fe84ebeb4b8ba2f24ed57f4de4bcbbf0cf1f03a0bc13e",
+      "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.statuscalc-v0.1.21/com.yx.statuscalc-0.1.21.zip"
     },
     {
       "id": "com.lejiu.dangeralert",
