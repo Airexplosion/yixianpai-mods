@@ -202,13 +202,13 @@
     {
       "id": "com.cuanbei.carddiy",
       "name": "卡牌 DIY 编辑器",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "author": "Cuanbei",
-      "description": "独立桌面卡牌 DIY 工作台：原生两卡融合（自定义斜切角度位置/正立卡面/一键对调）、梦境卡边框与镜像、自由镜像旋转裁剪、撤销重做、5档流光与 Spine/超凡至臻动效、官方「耗尽」及自定义色、一键与批量导出高清PNG/动效GIF。",
+      "description": "独立桌面卡牌 DIY 工作台（适配 2026-12-31 游戏更新）：原生两卡融合（自定义斜切角度位置/正立卡面/一键对调）、梦境卡边框与镜像、自由镜像旋转裁剪、撤销重做、5档流光与 Spine/超凡至臻动效、官方「耗尽」及自定义色、一键与批量导出高清PNG/动效GIF。",
       "sdkVersion": ">=1.0.0 <2.0.0",
       "repo": "https://github.com/Theoubei/yixianpai-card-diy",
-      "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.5.0/com.cuanbei.carddiy-0.5.0.zip",
-      "sha256": "cfa63509ff8a19b8759b5ad0c0a263878760baa6e670c0f784b030bb03594644"
+      "download": "https://github.com/Theoubei/yixianpai-card-diy/releases/download/v0.5.1/com.cuanbei.carddiy-0.5.1.zip",
+      "sha256": "fe779b3d064a09f8b933434d317f43d354200dd909ce50f33f2753a308ce2e2b"
     },
     {
       "id": "com.cuanbei.enemyboard",
