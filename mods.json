@@ -297,6 +297,17 @@
       "repo": "https://github.com/Airexplosion/yixianpai-mods",
       "download": "https://github.com/Airexplosion/yixianpai-mods/releases/download/com.yx.cloudhome-v0.2.1/com.yx.cloudhome-0.2.1.zip",
       "sha256": "589020372dbaadaf67adc4823a15b24977c6953b1c45850facc9175404c51c65"
+    },
+    {
+      "id": "com.yx.helper",
+      "name": "弈仙牌入门助手 · yxprank",
+      "version": "0.3.1",
+      "author": "0w0k",
+      "description": "按角色、副职业和百家之道查看高分天梯第一名的逐轮数据。牌面上方显示推荐分，侧栏提示突破时机、换牌次数和留牌。仅供参考，不自动操作。需 .NET 8 桌面运行时（x64）和 WebView2，含原生组件。",
+      "sdkVersion": ">=1.0.0 <2.0.0",
+      "repo": "https://github.com/0w0k/yxprank",
+      "download": "https://github.com/0w0k/yxprank/releases/download/com.yx.helper-v0.3.1/com.yx.helper-0.3.1.zip",
+      "sha256": "60fc7031445fa625c9c552298eb3e7563f384c0dba1f3dcfb27d2f999dbc76b3"
     }
   ]
 }
